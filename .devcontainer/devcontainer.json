@@ -1,0 +1,58 @@
+{
+  "name": "Origin Navigation - ROS2 Humble",
+  "dockerFile": "../Dockerfile",
+  "context": "..",
+
+  "workspaceFolder": "/ros2_ws",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/ros2_ws/src/origin_navigation,type=bind",
+
+  "runArgs": [
+    "--network=host",
+    "--cap-add=SYS_PTRACE",
+    "--security-opt=seccomp=unconfined",
+    "--privileged"
+  ],
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.black-formatter",
+        "ms-vscode.cpptools",
+        "twxs.cmake",
+        "ms-iot.vscode-ros",
+        "redhat.vscode-xml",
+        "dotjoshjohnson.xml"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/bin/python3",
+        "python.linting.enabled": true,
+        "python.linting.pylintEnabled": true,
+        "python.formatting.provider": "black",
+        "python.formatting.blackArgs": ["--line-length=100"],
+        "python.testing.pytestEnabled": true,
+        "python.testing.unittestEnabled": false,
+        "python.testing.pytestArgs": ["test"],
+        "editor.formatOnSave": true,
+        "editor.rulers": [100],
+        "files.trimTrailingWhitespace": true,
+        "files.insertFinalNewline": true,
+        "terminal.integrated.shell.linux": "/bin/bash",
+        "ros.distro": "humble"
+      }
+    }
+  },
+
+  "postCreateCommand": "sudo chown -R $(whoami) /ros2_ws",
+
+  "remoteEnv": {
+    "ROS_DOMAIN_ID": "30",
+    "TURTLEBOT3_MODEL": "burger",
+    "DISPLAY": "${localEnv:DISPLAY}"
+  },
+
+  "features": {},
+
+  "remoteUser": "root"
+}
