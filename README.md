@@ -958,18 +958,11 @@ MIT License - see LICENSE file for details.
 
 ---
 
-## 👤 Author
+## Author
 
 **Robotics Software Apprentice Candidate**
+
 Submitted for: Origin (formerly 10x Construction) - Robotics Software Apprentice Role
-
----
-
-## 🙏 Acknowledgments
-
-- **Origin Team**: For the opportunity and detailed assignment specification
-- **ROS2 Community**: For excellent documentation and tooling
-- **ROBOTIS**: For the TurtleBot3 platform
 
 ---
 
