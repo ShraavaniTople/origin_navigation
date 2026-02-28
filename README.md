@@ -958,12 +958,4 @@ MIT License - see LICENSE file for details.
 
 ---
 
-## Author
-
-**Robotics Software Apprentice Candidate**
-
-Submitted for: Origin (formerly 10x Construction) - Robotics Software Apprentice Role
-
----
-
 **Built with precision. Documented with care. Ready for production.**
