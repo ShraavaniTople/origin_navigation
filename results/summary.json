@@ -194,26 +194,26 @@
     {
       "controller": "stop-and-turn",
       "n_calls": 500,
-      "mean_us": "2.26",
-      "std_us": "0.75",
+      "mean_us": "2.30",
+      "std_us": "0.59",
       "min_us": "2.04",
-      "max_us": "15.71"
+      "max_us": "9.13"
     },
     {
       "controller": "linear+PP",
       "n_calls": 500,
-      "mean_us": "12.87",
-      "std_us": "4.75",
+      "mean_us": "12.93",
+      "std_us": "4.36",
       "min_us": "0.54",
-      "max_us": "38.88"
+      "max_us": "26.33"
     },
     {
       "controller": "spline+PP",
       "n_calls": 500,
-      "mean_us": "13.06",
-      "std_us": "2.91",
-      "min_us": "0.62",
-      "max_us": "20.96"
+      "mean_us": "13.82",
+      "std_us": "3.99",
+      "min_us": "0.67",
+      "max_us": "49.79"
     }
   ]
 }
