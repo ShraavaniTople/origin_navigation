@@ -1,4 +1,0 @@
-controller,n_calls,mean_us,std_us,min_us,max_us
-stop-and-turn,500,2.30,0.59,2.04,9.13
-linear+PP,500,12.93,4.36,0.54,26.33
-spline+PP,500,13.82,3.99,0.67,49.79

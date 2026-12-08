@@ -1,0 +1,4 @@
+operation,mean_ms
+"trajectory generation (figure8, 119 pts)",0.269
+PP step (original),0.0441
+PP step (progress-aware),0.0157
